@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Home">MY PORTFOLIO</a>
+      <div class="header-controls">
+        <nav class="nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="#top">Home</a></li>
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#interests">Interests</a></li>
+            <li><a class="nav-link" href="#skills">Skills</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+          <span class="theme-icon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+      <section class="hero container hero-grid">
+        <div class="hero-media" aria-hidden="true">
+          <img class="avatar" src="me.jpg" alt="Your portrait" />
+        </div>
+        <div class="hero-content">
+          <h1>Hi, I'm Eian Gabriel E. Aguilar</h1>
+          <p>I'm a student from Caraga State University, currently studying Bachelor of Science in Information Technology.</p>
+          <a class="cta" href="#interests">Interests</a>
+          <button class="edit-btn hero-edit-btn" data-section="hero" aria-label="Edit Hero Section">
+            <span class="edit-icon">✏️</span>
+            <span class="edit-text">Edit</span>
+          </button>
+        </div>
+      </section>
+
+      <section id="about" class="section container">
+        <div class="section-header">
+          <h2 class="section-title">ABOUT ME</h2>
+          <button class="edit-btn" data-section="about" aria-label="Edit About Me">
+            <span class="edit-icon">✏️</span>
+            <span class="edit-text">Edit</span>
+          </button>
+        </div>
+        <div class="title-underline">
+          <span class="line"></span>
+          <span class="line thin"></span>
+        </div>
+        <div class="about-body" id="about-content">
+          <p>I am 20 years old. Currently living in  P-3, Ampayon, Butuan City. But, my hometown is in Bayugan City. I am currently in a relationship with my loving girlfriend. I studied programming when I was in grade 9 at my Junior High School days, I enjoyed HTML/CSS when I was 15 years old, and now decided to study programming in college. A Junior in Caraga State University, chose Bachelor of Science in Informations Technology as my course.</p>
+          <p>I am not a fast learner, but I can apply what I have learned in my previous studies. I am a hardworking person, and I am a team player. Also, I have a lot of hobbies and interests. I really am passionate about programming and I want to have the time to learn more and be more diligent when it comes to programming.</p>
+        </div>
+      </section>
+
+      <section id="interests" class="section container">
+        <div class="section-header">
+          <h2 class="section-title">INTERESTS</h2>
+          <button class="edit-btn" data-section="interests" aria-label="Edit Interests">
+            <span class="edit-icon">✏️</span>
+            <span class="edit-text">Edit</span>
+          </button>
+        </div>
+        <div class="title-underline">
+          <span class="line"></span>
+          <span class="line thin"></span>
+        </div>
+
+        <div class="projects">
+          <article class="project">
+            <div class="thumb" aria-hidden="true">
+              <img src="basketball.jpeg" alt="Basketball" />
+            </div>
+            <div class="project-content">
+              <h3>Basketball</h3>
+              <p>I have loved playing basketball since I was a kid, I have learned basketball from my father. I continually loved playing until i got injured. But, I could still play but not much as before.</p>
+              <p>Got into a Division Meet in my Elementary Days.</p>
+            </div>
+          </article>
+          <article class="project">
+            <div class="thumb" aria-hidden="true">
+              <img src="games.jpg" alt="Games" />
+            </div>
+            <div class="project-content">
+              <h3>Games</h3>
+              <p>I got hooked playing online games when I was 9 years old. And I still do as of today, I'm a player for MASTS COD:M this year, but unfortunately CSU decided to cancel the team because of a short budget.</p>
+              <p>Been playing online games for 16 years now. I play Mobile Legends, Valorant, COD:M, and more.</p>
+            </div>
+          </article>
+          <article class="project">
+            <div class="thumb" aria-hidden="true">
+              <img src="art.webp" alt="Art" />
+            </div>
+            <div class="project-content">
+              <h3>Art</h3>
+              <p>Art has been a hobby of mine, just to pass boredom before. But, it's also the reason why I keep myself focused and occupied to find peace and calm myself down.</p>
+              <p>More like a relaxation and stress relief for me and disconnect from the world.</p>
+            </div>
+          </article>
+          <article class="project">
+            <div class="thumb" aria-hidden="true">
+              <img src="programming.jpg" alt="Programming" />
+            </div>
+            <div class="project-content">
+              <h3>Programming</h3>
+              <p>Of course, I love programming. I've been more curious when I was in high school, knowing that programming is deep and has a lot to learn. And I wanna explore and know what exactly programming is.</p>
+              <p>Programming is similar to art, where I can feel relaxed but whenever there is no bug involved.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section container">
+        <div class="section-header">
+          <h2 class="section-title">SKILLS</h2>
+          <button class="edit-btn" data-section="skills" aria-label="Edit Skills">
+            <span class="edit-icon">✏️</span>
+            <span class="edit-text">Edit</span>
+          </button>
+        </div>
+        <div class="title-underline">
+          <span class="line"></span>
+          <span class="line thin"></span>
+        </div>
+        <ul class="skills-list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Python</li>
+          <li>Java</li>
+          <li>C</li>
+        </ul>
+      </section>
+
+      <section id="contact" class="section container contact">
+        <div class="section-header">
+          <h2 class="section-title">CONTACT</h2>
+          <button class="edit-btn" data-section="contact" aria-label="Edit Contact">
+            <span class="edit-icon">✏️</span>
+            <span class="edit-text">Edit</span>
+          </button>
+        </div>
+        <div class="title-underline">
+          <span class="line"></span>
+          <span class="line thin"></span>
+        </div>
+        <div class="contact-info">
+          <p>Feel free to reach out to me through any of these platforms:</p>
+          <div class="social-links">
+            <a href="https://github.com/krazyhated" class="social-link" target="_blank" rel="noopener">
+              <span class="social-icon">📧</span>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.instagram.com/myb.eian/" class="social-link" target="_blank" rel="noopener">
+              <span class="social-icon">📷</span>
+              <span>Instagram</span>
+            </a>
+            <a href="https://www.facebook.com/myb.eian" class="social-link" target="_blank" rel="noopener">
+              <span class="social-icon">📘</span>
+              <span>Facebook</span>
+            </a>
+            <a href="mailto:eianaguilar.2004@gmail.com" class="social-link">
+              <span class="social-icon">📧</span>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+      </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="copyright">© Eian Aguilar. All rights reserved 2025.</p>
+      <ul class="social">
+    </div>
+  </footer>
+
+  <!-- Editing Modal -->
+  <div id="edit-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modal-title">Edit Content</h3>
+        <button id="close-modal" class="close-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="modal-editor" contenteditable="true"></div>
+      </div>
+      <div class="modal-footer">
+        <button id="save-changes" class="save-btn">Save Changes</button>
+        <button id="done-editing" class="done-btn">Done</button>
+        <button id="cancel-changes" class="cancel-btn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html> 
